@@ -1,0 +1,8 @@
+{
+  "source": "Google Trends (monthly, India, past 5 years)",
+  "geo": "IN",
+  "timeframe": "past 5 years, monthly",
+  "anchor": "protein powder",
+  "collected_at": "2026-12-04T17:38:10+00:00",
+  "demo": false
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "keyword": "sunscreen",
+    "category": "Skincare",
+    "yoy_growth": 0.289,
+    "signal": "Rising",
+    "headlines": [
+      "Dot & Key Certified as India’s #1 Sunscreen Brand by Euromonitor International Ltd.",
+      "Why Indian Skin Needs Its Own Sunscreen Language",
+      "The anti-sunscreen narrative: Viral SPF myth debunked",
+      "The Sunscreen Sin Dermatologists Want Indians To Stop Making And How Eucerin Is Addressing It",
+      "11 Korean sunscreen picks that actually understand Indian skin",
+      "Lotus Herbals launches campaign for India’s first hydro-activated sunscreen"
+    ],
+    "why_rising": "Growing awareness of skin damage from sunlight and the need for tailored products is driving interest.",
+    "product_idea": "A biodegradable, mineral-based sunscreen suitable for all skin types.",
+    "target_customer": "Urban Indian adults aged 25-45 with high daily sun exposure.",
+    "go_to_market": "Targeted digital marketing campaigns and collaborations with beauty influencers.",
+    "risk": "Ensuring product efficacy and safety, especially in light of dermatological concerns.",
+    "generated_by": "ollama qwen2.5:3b",
+    "review_note": "Reviewed: removed a skin-tone assumption from the AI's target customer."
+  },
+  {
+    "keyword": "protein powder",
+    "category": "Supplements",
+    "yoy_growth": 0.363,
+    "signal": "Rising",
+    "headlines": [
+      "The Protein Brand That Skipped the Metros: Can AS-IT-IS Nutrition Win India's Kitchens Too?",
+      "India’s Marico Invests $12M to Boost Majority Stake in Plant Protein Player Cosmix",
+      "Protein powder, coffee for police work: UP cop suspended over bribe demand in case",
+      "Protein powder or medicine? New FDA rules draw a sharper line",
+      "Affordable Nutrition for Every Indian: Jan Aushadhi Nutraceuticals",
+      "India is the largest producer of milk: Why are whey protein imports rising?"
+    ],
+    "why_rising": "Rising interest in protein powder in India is driven by growing health consciousness and affordability initiatives.",
+    "product_idea": "A budget-friendly, high-protein, plant-based protein powder for fitness enthusiasts and health-conscious consumers.",
+    "target_customer": "Fitness enthusiasts, health-conscious individuals, and those looking for affordable protein supplements.",
+    "go_to_market": "Utilize digital marketing and partnerships with fitness influencers to reach target customers.",
+    "risk": "Ensure product quality and safety, and monitor market trends for potential regulatory changes.",
+    "generated_by": "ollama qwen2.5:3b"
+  },
+  {
+    "keyword": "collagen",
+    "category": "Supplements",
+    "yoy_growth": 0.158,
+    "signal": "Rising",
+    "headlines": [
+      "Evidence-Based Use of Undenatured Type II Collagen in the Management of Osteoarthritis in the Indian Subcontinent and Southeast Asia: A Narrative Review and an Expert Opinion",
+      "Top 7 collagen supplements for radiant skin in India (2026)",
+      "Quantitative assessment of collagen architecture from routine histopathological images shows concordance with Second Harmonic Generation microscopy",
+      "What 5 dermatologists actually think of collagen supplements",
+      "‘Glowing skin’ lands Amazon, Tata 1mg on FSSAI radar; marine collagen powder under scanner",
+      "RESET Launches Marine Collagen Peptides Amid India’s Growing Wellness and Beauty-From-Within Trend"
+    ],
+    "why_rising": "The rising interest in collagen supplements is driven by growing awareness and evidence supporting its benefits for skin health and joint health in India.",
+    "product_idea": "Undenatured Type II Collagen Powder for Joint and Skin Health",
+    "target_customer": "Health-conscious individuals, especially women over 30 seeking anti-aging solutions and joint support.",
+    "go_to_market": "Partner with dermatologists and wellness influencers to promote the product through social media and beauty blogs.",
+    "risk": "Ensure the product's quality and efficacy through rigorous testing and certification by Indian regulatory bodies.",
+    "generated_by": "ollama qwen2.5:3b"
+  },
+  {
+    "keyword": "ceramide",
+    "category": "Skincare",
+    "yoy_growth": 0.242,
+    "signal": "Rising",
+    "headlines": [
+      "10 Best Baby Lotions for Dry Skin in India",
+      "A complete guide to using ceramides in your skincare routine",
+      "Ceramide NP (3) Market | Global Market Analysis Report - 2035",
+      "\"Indian consumers love it too\"... TONYMOLY's 'Mochi Toner' wins top prize at the Nykaa Beauty Awards",
+      "Emcutix Biopharma unveils AquaOat with’s unique technological innovation",
+      "Editor’s Pick: 7 Ceramide-Infused Moisturisers For A Well-Protected Skin Barrier"
+    ],
+    "why_rising": "The rising interest in ceramides is driven by increasing awareness of skin barrier protection and consumer demand for effective skincare solutions.",
+    "product_idea": "Ceramide Moisturizing Cream for Dry Skin",
+    "target_customer": "Dry skin sufferers and consumers looking for effective ceramide-based skincare solutions.",
+    "go_to_market": "Partner with dermatologists and skincare influencers to reach target customers.",
+    "risk": "Ensure product efficacy and safety, as ceramide is a key component in skin barrier repair and maintenance.",
+    "generated_by": "ollama qwen2.5:3b"
+  },
+  {
+    "keyword": "electrolyte drink",
+    "category": "Functional food & drinks",
+    "yoy_growth": 0.333,
+    "signal": "Rising",
+    "headlines": [
+      "ORS or electrolyte drinks for hydration? Doctors explain which one you really need",
+      "ORS Lookalikes and Regulatory Failure: How Brands Keep Putting Children at Risk",
+      "Why Maharashtra FDA Seized ₹56L of Energy Drinks",
+      "Hyderabad paediatrician launches petition over misleading electrolyte drink branding",
+      "Kenvue strengthens its hydration portfolio in India with ORSL TM and eRZL TM offering complete hydration",
+      "Kenvue differentiates its ORS brand from its electrolyte drink"
+    ],
+    "why_rising": "Increasing awareness of hydration needs, especially during hot weather and sports activities, drives interest in electrolyte drinks.",
+    "product_idea": "A natural, low-sugar electrolyte drink for post-exercise recovery and hot-weather hydration.",
+    "target_customer": "Fitness enthusiasts, athletes, and individuals in hot climates like India's southern regions.",
+    "go_to_market": "Partner with fitness trainers and gyms for product placement and marketing campaigns.",
+    "risk": "Do not use the term 'ORS': since Oct 2025 FSSAI allows it only for WHO-formula products. Check FSSAI beverage rules.",
+    "generated_by": "ollama qwen2.5:3b",
+    "review_note": "Reviewed: corrected 'ORS' naming and 'FDA' to India's FSSAI rules."
+  },
+  {
+    "keyword": "niacinamide",
+    "category": "Skincare",
+    "yoy_growth": 0.137,
+    "signal": "Stable",
+    "headlines": [
+      "Best Niacinamide Serums in India for Hyperpigmentation & Dark Spots",
+      "Niacin and Niacinamide Market",
+      "9 best niacinamide serums for brighter skin in India: Dermatologist-approved picks (2026)",
+      "Top 7 Best Niacinamide Serums for Oily and Acne-Prone Skin in India",
+      "Tetracyclines and niacinamide to the rescue in a case of dermatitis herpetiformis",
+      "Your Favourite NIVEA Soft, Now in a Gel Format - Introducing NIVEA Soft Gel, a Serum-Infused Gel"
+    ],
+    "why_rising": "Increased focus on skincare and dermatological treatments in India, driven by growing awareness of skin conditions and beauty products.",
+    "product_idea": "A niacinamide serum formulated for sensitive skin types to address hyperpigmentation and dark spots.",
+    "target_customer": "Women aged 25-45 with sensitive skin and concerns about hyperpigmentation and dark spots.",
+    "go_to_market": "Target dermatology clinics and beauty influencers who can promote the product through social media and beauty blogs.",
+    "risk": "Ensure the product is free from irritants and suitable for sensitive skin types to avoid adverse reactions.",
+    "generated_by": "ollama qwen2.5:3b"
+  }
+]

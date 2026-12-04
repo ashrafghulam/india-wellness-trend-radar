@@ -1,0 +1,92 @@
+[
+ {
+  "keyword": "sunscreen",
+  "category": "Skincare",
+  "yoy_growth": 0.289,
+  "signal": "Rising",
+  "headlines": [
+   "Dot & Key Certified as India’s #1 Sunscreen Brand by Euromonitor International Ltd.",
+   "Why Indian Skin Needs Its Own Sunscreen Language",
+   "The anti-sunscreen narrative: Viral SPF myth debunked",
+   "The Sunscreen Sin Dermatologists Want Indians To Stop Making And How Eucerin Is Addressing It",
+   "11 Korean sunscreen picks that actually understand Indian skin",
+   "Lotus Herbals launches campaign for India’s first hydro-activated sunscreen"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"sunscreen\" (category: Skincare) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +29%\n- Momentum over the last 6 months: +1.9% per month\n- Signal: Rising\n\nRecent Indian news headlines about this topic:\n- Dot & Key Certified as India’s #1 Sunscreen Brand by Euromonitor International Ltd.\n- Why Indian Skin Needs Its Own Sunscreen Language\n- The anti-sunscreen narrative: Viral SPF myth debunked\n- The Sunscreen Sin Dermatologists Want Indians To Stop Making And How Eucerin Is Addressing It\n- 11 Korean sunscreen picks that actually understand Indian skin\n- Lotus Herbals launches campaign for India’s first hydro-activated sunscreen\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ },
+ {
+  "keyword": "protein powder",
+  "category": "Supplements",
+  "yoy_growth": 0.363,
+  "signal": "Rising",
+  "headlines": [
+   "The Protein Brand That Skipped the Metros: Can AS-IT-IS Nutrition Win India's Kitchens Too?",
+   "India’s Marico Invests $12M to Boost Majority Stake in Plant Protein Player Cosmix",
+   "Protein powder, coffee for police work: UP cop suspended over bribe demand in case",
+   "Protein powder or medicine? New FDA rules draw a sharper line",
+   "Affordable Nutrition for Every Indian: Jan Aushadhi Nutraceuticals",
+   "India is the largest producer of milk: Why are whey protein imports rising?"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"protein powder\" (category: Supplements) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +36%\n- Momentum over the last 6 months: +2.6% per month\n- Signal: Rising\n\nRecent Indian news headlines about this topic:\n- The Protein Brand That Skipped the Metros: Can AS-IT-IS Nutrition Win India's Kitchens Too?\n- India’s Marico Invests $12M to Boost Majority Stake in Plant Protein Player Cosmix\n- Protein powder, coffee for police work: UP cop suspended over bribe demand in case\n- Protein powder or medicine? New FDA rules draw a sharper line\n- Affordable Nutrition for Every Indian: Jan Aushadhi Nutraceuticals\n- India is the largest producer of milk: Why are whey protein imports rising?\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ },
+ {
+  "keyword": "collagen",
+  "category": "Supplements",
+  "yoy_growth": 0.158,
+  "signal": "Rising",
+  "headlines": [
+   "Evidence-Based Use of Undenatured Type II Collagen in the Management of Osteoarthritis in the Indian Subcontinent and Southeast Asia: A Narrative Review and an Expert Opinion",
+   "Top 7 collagen supplements for radiant skin in India (2026)",
+   "Quantitative assessment of collagen architecture from routine histopathological images shows concordance with Second Harmonic Generation microscopy",
+   "What 5 dermatologists actually think of collagen supplements",
+   "‘Glowing skin’ lands Amazon, Tata 1mg on FSSAI radar; marine collagen powder under scanner",
+   "RESET Launches Marine Collagen Peptides Amid India’s Growing Wellness and Beauty-From-Within Trend"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"collagen\" (category: Supplements) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +16%\n- Momentum over the last 6 months: +1.6% per month\n- Signal: Rising\n\nRecent Indian news headlines about this topic:\n- Evidence-Based Use of Undenatured Type II Collagen in the Management of Osteoarthritis in the Indian Subcontinent and Southeast Asia: A Narrative Review and an Expert Opinion\n- Top 7 collagen supplements for radiant skin in India (2026)\n- Quantitative assessment of collagen architecture from routine histopathological images shows concordance with Second Harmonic Generation microscopy\n- What 5 dermatologists actually think of collagen supplements\n- ‘Glowing skin’ lands Amazon, Tata 1mg on FSSAI radar; marine collagen powder under scanner\n- RESET Launches Marine Collagen Peptides Amid India’s Growing Wellness and Beauty-From-Within Trend\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ },
+ {
+  "keyword": "ceramide",
+  "category": "Skincare",
+  "yoy_growth": 0.242,
+  "signal": "Rising",
+  "headlines": [
+   "10 Best Baby Lotions for Dry Skin in India",
+   "A complete guide to using ceramides in your skincare routine",
+   "Ceramide NP (3) Market | Global Market Analysis Report - 2035",
+   "\"Indian consumers love it too\"... TONYMOLY's 'Mochi Toner' wins top prize at the Nykaa Beauty Awards",
+   "Emcutix Biopharma unveils AquaOat with’s unique technological innovation",
+   "Editor’s Pick: 7 Ceramide-Infused Moisturisers For A Well-Protected Skin Barrier"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"ceramide\" (category: Skincare) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +24%\n- Momentum over the last 6 months: +2.0% per month\n- Signal: Rising\n\nRecent Indian news headlines about this topic:\n- 10 Best Baby Lotions for Dry Skin in India\n- A complete guide to using ceramides in your skincare routine\n- Ceramide NP (3) Market | Global Market Analysis Report - 2035\n- \"Indian consumers love it too\"... TONYMOLY's 'Mochi Toner' wins top prize at the Nykaa Beauty Awards\n- Emcutix Biopharma unveils AquaOat with’s unique technological innovation\n- Editor’s Pick: 7 Ceramide-Infused Moisturisers For A Well-Protected Skin Barrier\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ },
+ {
+  "keyword": "electrolyte drink",
+  "category": "Functional food & drinks",
+  "yoy_growth": 0.333,
+  "signal": "Rising",
+  "headlines": [
+   "ORS or electrolyte drinks for hydration? Doctors explain which one you really need",
+   "ORS Lookalikes and Regulatory Failure: How Brands Keep Putting Children at Risk",
+   "Why Maharashtra FDA Seized ₹56L of Energy Drinks",
+   "Hyderabad paediatrician launches petition over misleading electrolyte drink branding",
+   "Kenvue strengthens its hydration portfolio in India with ORSL TM and eRZL TM offering complete hydration",
+   "Kenvue differentiates its ORS brand from its electrolyte drink"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"electrolyte drink\" (category: Functional food & drinks) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +33%\n- Momentum over the last 6 months: +1.4% per month\n- Signal: Rising\n\nRecent Indian news headlines about this topic:\n- ORS or electrolyte drinks for hydration? Doctors explain which one you really need\n- ORS Lookalikes and Regulatory Failure: How Brands Keep Putting Children at Risk\n- Why Maharashtra FDA Seized ₹56L of Energy Drinks\n- Hyderabad paediatrician launches petition over misleading electrolyte drink branding\n- Kenvue strengthens its hydration portfolio in India with ORSL TM and eRZL TM offering complete hydration\n- Kenvue differentiates its ORS brand from its electrolyte drink\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ },
+ {
+  "keyword": "niacinamide",
+  "category": "Skincare",
+  "yoy_growth": 0.137,
+  "signal": "Stable",
+  "headlines": [
+   "Best Niacinamide Serums in India for Hyperpigmentation & Dark Spots",
+   "Niacin and Niacinamide Market",
+   "9 best niacinamide serums for brighter skin in India: Dermatologist-approved picks (2026)",
+   "Top 7 Best Niacinamide Serums for Oily and Acne-Prone Skin in India",
+   "Tetracyclines and niacinamide to the rescue in a case of dermatitis herpetiformis",
+   "Your Favourite NIVEA Soft, Now in a Gel Format - Introducing NIVEA Soft Gel, a Serum-Infused Gel"
+  ],
+  "prompt": "You are a market analyst for a Taiwanese company that develops and manufactures dietary supplements, functional drinks and skincare for other brands.\n\nTopic: \"niacinamide\" (category: Skincare) in India.\nGoogle Trends data for India:\n- Interest in the last 3 months vs the same period a year ago: +14%\n- Momentum over the last 6 months: +1.4% per month\n- Signal: Stable\n\nRecent Indian news headlines about this topic:\n- Best Niacinamide Serums in India for Hyperpigmentation & Dark Spots\n- Niacin and Niacinamide Market\n- 9 best niacinamide serums for brighter skin in India: Dermatologist-approved picks (2026)\n- Top 7 Best Niacinamide Serums for Oily and Acne-Prone Skin in India\n- Tetracyclines and niacinamide to the rescue in a case of dermatitis herpetiformis\n- Your Favourite NIVEA Soft, Now in a Gel Format - Introducing NIVEA Soft Gel, a Serum-Infused Gel\n\nUsing ONLY the information above plus general, well-known knowledge, return JSON with:\n  \"why_rising\": one sentence on the likely reason for the trend,\n  \"product_idea\": one concrete product the company could develop for India,\n  \"target_customer\": who would buy it,\n  \"go_to_market\": one sentence on how to reach them,\n  \"risk\": one sentence on the main risk or what to check first.\nKeep each value under 30 words. Do not invent statistics. Return only JSON."
+ }
+]
