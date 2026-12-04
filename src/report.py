@@ -1,0 +1,115 @@
+"""Build a short PDF opportunity report for management.
+
+Usage:
+    python -m src.report
+"""
+import json
+from datetime import date
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib.units import cm
+from reportlab.platypus import (Image, Paragraph, SimpleDocTemplate, Spacer,
+                                Table, TableStyle, KeepTogether)
+
+from src.common import (DATA, INSIGHTS_JSON, META_JSON, METRICS_CSV, REPORTS,
+                        TRENDS_CSV)
+
+NAVY = colors.HexColor("#1F3A5F")
+
+
+def chart(keywords: list, path) -> None:
+    df = pd.read_csv(TRENDS_CSV, parse_dates=["date"])
+    df = df[df["keyword"].isin(keywords)]
+    df = df[df["date"] >= df["date"].max() - pd.Timedelta(weeks=156)]
+    fig, ax = plt.subplots(figsize=(8, 3.2), dpi=150)
+    for kw in keywords:
+        s = df[df["keyword"] == kw].set_index("date")["interest"]
+        s = (s / s.mean() * 100).rolling(3, min_periods=1).mean()  # 100 = topic's own average
+        ax.plot(s.index, s.values, label=kw, linewidth=1.8)
+    ax.set_ylabel("Index (100 = own 3-year average)")
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(fontsize=7, ncol=3, frameon=False)
+    ax.grid(axis="y", alpha=0.3)
+    ax.axhline(100, color="grey", linewidth=0.8, linestyle="--")
+    fig.tight_layout()
+    fig.savefig(path)
+    plt.close(fig)
+
+
+def pct(x) -> str:
+    return "n/a" if x is None or pd.isna(x) else f"{x:+.0%}"
+
+
+def main() -> str:
+    meta = json.loads(META_JSON.read_text())
+    metrics = pd.read_csv(METRICS_CSV)
+    ideas = json.loads(INSIGHTS_JSON.read_text())
+
+    ss = getSampleStyleSheet()
+    h1 = ParagraphStyle("h1", parent=ss["Title"], fontSize=18, textColor=NAVY, spaceAfter=4)
+    h2 = ParagraphStyle("h2", parent=ss["Heading2"], fontSize=12, textColor=NAVY, spaceBefore=8, spaceAfter=4)
+    body = ParagraphStyle("b", parent=ss["BodyText"], fontSize=9, leading=12)
+    small = ParagraphStyle("s", parent=body, fontSize=7.5, textColor=colors.grey)
+
+    out = REPORTS / f"india_wellness_report_{date.today():%Y%m%d}.pdf"
+    doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=1.6*cm, rightMargin=1.6*cm,
+                            topMargin=1.4*cm, bottomMargin=1.4*cm)
+    story = [Paragraph("India Wellness Opportunity Report", h1),
+             Paragraph(f"{date.today():%d %B %Y} &nbsp;|&nbsp; Source: {meta['source']}, "
+                       f"region {meta['geo']}", small)]
+    if meta.get("demo"):
+        story.append(Paragraph("<b>DEMO DATA - NOT REAL. For testing the tool only.</b>",
+                               ParagraphStyle("w", parent=body, textColor=colors.red)))
+
+    rising = metrics[metrics["signal"] == "Rising"]
+    story += [Spacer(1, 6), Paragraph("Key findings", h2),
+              Paragraph(f"Out of {len(metrics)} tracked topics, <b>{len(rising)} are rising</b> "
+                        f"(15%+ higher search interest than a year ago and still growing). "
+                        f"Top opportunities: <b>{', '.join(i['keyword'] for i in ideas[:3])}</b>.", body)]
+
+    top_kws = [i["keyword"] for i in ideas[:6]]
+    png = DATA / "report_chart.png"
+    chart(top_kws, png)
+    story += [Spacer(1, 4), Image(str(png), width=17.5*cm, height=7*cm)]
+
+    story.append(Paragraph("Topic ranking", h2))
+    rows = [["Topic", "Category", "vs year ago", "Signal", "Score"]]
+    for r in metrics.head(10).itertuples():
+        rows.append([r.keyword, r.category, pct(r.yoy_growth), r.signal, f"{r.opportunity_score:.2f}"])
+    t = Table(rows, colWidths=[4.2*cm, 4.4*cm, 2.6*cm, 2.4*cm, 2*cm])
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), NAVY), ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("FONTSIZE", (0, 0), (-1, -1), 8.5),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#EEF2F7")]),
+        ("GRID", (0, 0), (-1, -1), 0.3, colors.lightgrey),
+    ]))
+    story.append(t)
+
+    story.append(Paragraph("Product opportunities (AI-assisted)", h2))
+    for i in ideas:
+        story.append(KeepTogether([Paragraph(
+            f"<b>{i['keyword'].title()}</b> ({i['category']}, {pct(i['yoy_growth'])} vs year ago)<br/>"
+            f"<b>Why:</b> {i.get('why_rising', '')}<br/>"
+            f"<b>Idea:</b> {i.get('product_idea', '')} &nbsp; <b>For:</b> {i.get('target_customer', '')}<br/>"
+            f"<b>Go-to-market:</b> {i.get('go_to_market', '')} &nbsp; <b>Check first:</b> {i.get('risk', '')}"
+            + (f"<br/><i>{i['review_note']}</i>" if i.get('review_note') else ""),
+            body), Spacer(1, 5)]))
+
+    story.append(Paragraph(
+        "Method: Google Trends interest for India over 5 years, rescaled with a common anchor term. "
+        "Growth = last 3 months vs the same 3 months a year earlier. Ideas are generated by an LLM "
+        "from these numbers and real headlines, and should be checked by the team before use. "
+        "Search interest shows attention, not sales.", small))
+    doc.build(story)
+    print(f"Saved {out}")
+    return str(out)
+
+
+if __name__ == "__main__":
+    main()

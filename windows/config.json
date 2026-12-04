@@ -1,0 +1,33 @@
+{
+  "geo": "IN",
+  "timeframe": "today 5-y",
+  "anchor": "vitamin",
+  "categories": {
+    "Supplements": [
+      "ashwagandha",
+      "collagen",
+      "probiotics",
+      "protein powder",
+      "multivitamin",
+      "omega 3",
+      "biotin",
+      "melatonin"
+    ],
+    "Skincare": [
+      "sunscreen",
+      "niacinamide",
+      "hyaluronic acid",
+      "retinol",
+      "vitamin c serum",
+      "ceramide"
+    ],
+    "Functional food & drinks": [
+      "apple cider vinegar",
+      "green tea",
+      "moringa",
+      "electrolyte drink",
+      "millets"
+    ]
+  },
+  "news_per_keyword": 8
+}

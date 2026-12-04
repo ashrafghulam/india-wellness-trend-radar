@@ -1,0 +1,48 @@
+# India Wellness Trend Radar - settings
+
+geo: IN                # Google Trends region (India)
+timeframe: today 5-y   # 5 years of weekly data
+
+# Keywords to track, grouped by category.
+# Google Trends compares at most 5 terms per request, so each group is
+# fetched in batches together with an anchor term for comparable scale.
+anchor: vitamin
+
+categories:
+  Supplements:
+    - ashwagandha
+    - collagen
+    - probiotics
+    - protein powder
+    - multivitamin
+    - omega 3
+    - biotin
+    - melatonin
+  Skincare:
+    - sunscreen
+    - niacinamide
+    - hyaluronic acid
+    - retinol
+    - vitamin c serum
+    - ceramide
+  Functional food & drinks:
+    - apple cider vinegar
+    - green tea
+    - moringa
+    - electrolyte drink
+    - millets
+
+news:
+  per_keyword: 8        # headlines per keyword from Google News RSS
+  language: en-IN
+
+analysis:
+  recent_weeks: 13      # "now" window (about 3 months)
+  baseline_weeks: 52    # compared with the same weeks one year earlier
+  top_n: 6              # how many rising topics get AI insights
+
+llm:
+  backend: ollama       # ollama | gemini | none
+  ollama_model: qwen2.5:7b
+  ollama_url: http://localhost:11434
+  gemini_model: gemini-2.5-flash   # needs GEMINI_API_KEY in the environment

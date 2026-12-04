@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pyc
+data/report_chart.png
+.streamlit/secrets.toml

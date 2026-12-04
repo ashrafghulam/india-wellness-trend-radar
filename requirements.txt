@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+pyyaml
+requests
+pytrends
+feedparser
+streamlit>=1.32
+plotly
+matplotlib
+reportlab
