@@ -1,8 +1,8 @@
-name: Weekly trend update
+name: Trend update (manual)
 
+# Run by hand from the Actions tab. Not scheduled: Google Trends often
+# rate-limits cloud servers, so automatic weekly runs would fail.
 on:
-  schedule:
-    - cron: "17 2 * * 1"   # every Monday 02:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -n "$GEMINI_API_KEY" ]; then sed -i 's/backend: .*/backend: gemini/' config.yaml; \
-          else sed -i 's/backend: .*/backend: none/' config.yaml; fi
+          else echo "No GEMINI_API_KEY set; stopping so reviewed AI insights are not replaced."; exit 1; fi
           python run.py
       - name: Commit new data and report
         run: |
