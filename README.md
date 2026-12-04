@@ -2,6 +2,8 @@
 
 **An AI tool that spots growing consumer demand in India's health supplement and skincare market, and turns it into product ideas a business can act on.**
 
+🔗 **Live dashboard:** [india-wellness-radar.streamlit.app](https://india-wellness-radar.streamlit.app) &nbsp;·&nbsp; 📄 **Report:** [PDF](reports/India_Wellness_Opportunity_Report.pdf)
+
 ![Dashboard](docs/dashboard.png)
 
 ## The business question
